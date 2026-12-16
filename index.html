@@ -1,1 +1,52 @@
-<p>hello world</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7ff">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <p class="eyebrow">A quick classic</p>
+        <h1>Rock Paper Scissors</h1>
+        <p class="intro">Choose your move and see if you can beat the computer.</p>
+
+        <section class="scoreboard" aria-label="Score">
+            <div class="score">
+                <span class="score-label">You</span>
+                <strong id="player-score">0</strong>
+            </div>
+            <span class="score-divider" aria-hidden="true">:</span>
+            <div class="score">
+                <span class="score-label">Computer</span>
+                <strong id="computer-score">0</strong>
+            </div>
+        </section>
+
+        <section class="round" aria-live="polite" aria-atomic="true">
+            <p id="result" class="result">Make your move!</p>
+            <p id="round-details" class="round-details">First to play? Pick one below.</p>
+        </section>
+
+        <div class="choices" aria-label="Choose your move">
+            <button class="choice" type="button" data-choice="rock" aria-label="Choose rock">
+                <span class="choice-icon" aria-hidden="true">✊</span>
+                <span>Rock</span>
+            </button>
+            <button class="choice" type="button" data-choice="paper" aria-label="Choose paper">
+                <span class="choice-icon" aria-hidden="true">✋</span>
+                <span>Paper</span>
+            </button>
+            <button class="choice" type="button" data-choice="scissors" aria-label="Choose scissors">
+                <span class="choice-icon" aria-hidden="true">✌️</span>
+                <span>Scissors</span>
+            </button>
+        </div>
+
+        <button id="reset" class="reset-button" type="button">Reset score</button>
+    </main>
+</body>
+</html>
